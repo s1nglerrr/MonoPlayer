@@ -1,8 +1,8 @@
 # Mono Player
 
-Минималистичный чёрно-белый музыкальный плеер для Android 13+ (Kotlin, Jetpack Compose, Media3).
+Простой музыкальный плеер для `Android 13+` без рекламы и лишних функций.
 
-**Автор:** [s1nglerrR](https://github.com/s1nglerrR)
+**Автор:** [s1nglerrR](https://github.com/s1nglerrr)
 
 ## Запуск
 1. Android Studio (Ladybug 2024.2+ или новее) → File → Open → папка `MonoPlayer`.
