@@ -7,15 +7,15 @@ plugins {
 }
 
 android {
-    namespace = "com.example.monoplayer"
+    namespace = "com.s1nglerrR.monoplayer"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.monoplayer"
+        applicationId = "com.s1nglerrR.monoplayer"
         minSdk = 33
         targetSdk = 35
         versionCode = 1
-        versionName = "1.0"
+        versionName = "0.0.1"
     }
 
     buildTypes {
