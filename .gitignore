@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+captures/
+.DS_Store
+
+# Keystore и секреты подписи — НИКОГДА не коммитить
+*.keystore
+*.jks
+keystore.properties
+
+# Kotlin
+.kotlin/
+
+# Android Studio / profiling
+*.hprof
+.externalNativeBuild/
+.cxx/
