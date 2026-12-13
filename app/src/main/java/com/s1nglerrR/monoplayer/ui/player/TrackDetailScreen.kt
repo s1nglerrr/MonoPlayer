@@ -219,8 +219,12 @@ private fun MetaCard(track: Track, d: TrackDetails?) {
         stringResource(R.string.meta_duration) to formatDuration(track.durationMs),
         stringResource(R.string.meta_format) to
             listOfNotNull(track.extension.ifBlank { null }, d?.mime).joinToString(" · "),
-        d?.bitrateKbps?.let { stringResource(R.string.meta_bitrate) to "$it кбит/с" },
-        d?.sampleRateHz?.let { stringResource(R.string.meta_samplerate) to "$it Гц" },
+        d?.bitrateKbps?.let {
+            stringResource(R.string.meta_bitrate) to stringResource(R.string.unit_bitrate, it)
+        },
+        d?.sampleRateHz?.let {
+            stringResource(R.string.meta_samplerate) to stringResource(R.string.unit_samplerate, it)
+        },
         stringResource(R.string.meta_size) to formatSize(track.sizeBytes),
         stringResource(R.string.meta_path) to track.path,
     )

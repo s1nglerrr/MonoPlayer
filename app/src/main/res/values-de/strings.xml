@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Deutsch. -->
+<resources>
+
+    <string name="app_name">Mono Player</string>
+
+    <!-- Bibliothek -->
+    <string name="library_title">Musik</string>
+    <string name="search">Suchen</string>
+    <string name="search_hint">Titelname</string>
+    <string name="close">Schließen</string>
+    <string name="sort">Sortieren</string>
+    <string name="sort_date">Nach Datum</string>
+    <string name="sort_duration">Nach Dauer</string>
+    <string name="sort_title">Nach Titel</string>
+    <string name="sort_artist">Nach Interpret</string>
+    <string name="empty_library">Noch keine Titel</string>
+    <string name="empty_library_hint">Füge Musik zu deinem Gerät hinzu – sie erscheint hier automatisch</string>
+    <string name="no_results">Nichts gefunden</string>
+
+    <!-- Design -->
+    <string name="theme_system">Design: System</string>
+    <string name="theme_light">Design: hell</string>
+    <string name="theme_dark">Design: dunkel</string>
+
+    <!-- Berechtigungen -->
+    <string name="perm_title">Zugriff auf Musik erforderlich</string>
+    <string name="perm_text">Um deine Titel anzuzeigen, braucht der Player Zugriff auf die Audiodateien dieses Geräts. Die Benachrichtigungsberechtigung wird benötigt, um die Wiedergabe über die Benachrichtigungsleiste zu steuern.</string>
+    <string name="perm_grant">Erlauben</string>
+    <string name="perm_settings">Einstellungen öffnen</string>
+
+    <!-- Platzhalter -->
+    <string name="unknown_artist">Unbekannter Interpret</string>
+    <string name="unknown_album">Unbekanntes Album</string>
+
+    <!-- Titelansicht -->
+    <string name="track_info">Über den Titel</string>
+    <string name="back">Zurück</string>
+    <string name="play">Abspielen</string>
+    <string name="pause">Pause</string>
+    <string name="next">Weiter</string>
+    <string name="previous">Vorheriger Titel</string>
+    <string name="shuffle">Zufallswiedergabe</string>
+    <string name="repeat">Wiederholen</string>
+    <string name="tempo_pitch">Tempo und Tonhöhe</string>
+    <string name="tempo">Tempo</string>
+    <string name="pitch">Tonhöhe, Halbtöne</string>
+    <string name="linked">Tempo und Tonhöhe koppeln</string>
+    <string name="linked_hint">Schneller bedeutet höher – wie bei einer Schallplatte</string>
+    <string name="reset">Zurücksetzen</string>
+    <string name="delete_track">Vom Gerät löschen</string>
+
+    <!-- Metadaten -->
+    <string name="meta_title">Titel</string>
+    <string name="meta_artist">Interpret</string>
+    <string name="meta_album">Album</string>
+    <string name="meta_genre">Genre</string>
+    <string name="meta_year">Jahr</string>
+    <string name="meta_added">Hinzugefügt</string>
+    <string name="meta_duration">Dauer</string>
+    <string name="meta_format">Format</string>
+    <string name="meta_bitrate">Bitrate</string>
+    <string name="meta_samplerate">Abtastrate</string>
+    <string name="meta_size">Größe</string>
+    <string name="meta_path">Pfad</string>
+
+    <!-- Einheiten -->
+    <string name="unit_size_mb">%1$.1f MB</string>
+    <string name="unit_size_kb">%1$.0f KB</string>
+    <string name="unit_bitrate">%1$d kb/s</string>
+    <string name="unit_samplerate">%1$d Hz</string>
+</resources>

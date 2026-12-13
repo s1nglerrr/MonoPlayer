@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Español. -->
+<resources>
+
+    <string name="app_name">Mono Player</string>
+
+    <!-- Biblioteca -->
+    <string name="library_title">Música</string>
+    <string name="search">Buscar</string>
+    <string name="search_hint">Título de la pista</string>
+    <string name="close">Cerrar</string>
+    <string name="sort">Ordenar</string>
+    <string name="sort_date">Por fecha de alta</string>
+    <string name="sort_duration">Por duración</string>
+    <string name="sort_title">Por título</string>
+    <string name="sort_artist">Por artista</string>
+    <string name="empty_library">Aún no hay pistas</string>
+    <string name="empty_library_hint">Añade música a tu dispositivo y aparecerá aquí automáticamente</string>
+    <string name="no_results">Sin resultados</string>
+
+    <!-- Tema -->
+    <string name="theme_system">Tema: sistema</string>
+    <string name="theme_light">Tema: claro</string>
+    <string name="theme_dark">Tema: oscuro</string>
+
+    <!-- Permisos -->
+    <string name="perm_title">Se requiere acceso a la música</string>
+    <string name="perm_text">Para mostrar tus pistas, el reproductor necesita acceso a los archivos de audio de este dispositivo. El permiso de notificaciones permite controlar la reproducción desde el panel de notificaciones.</string>
+    <string name="perm_grant">Permitir</string>
+    <string name="perm_settings">Abrir ajustes</string>
+
+    <!-- Valores por defecto -->
+    <string name="unknown_artist">Artista desconocido</string>
+    <string name="unknown_album">Álbum desconocido</string>
+
+    <!-- Pantalla de la pista -->
+    <string name="track_info">Sobre la pista</string>
+    <string name="back">Atrás</string>
+    <string name="play">Reproducir</string>
+    <string name="pause">Pausa</string>
+    <string name="next">Siguiente</string>
+    <string name="previous">Anterior</string>
+    <string name="shuffle">Aleatorio</string>
+    <string name="repeat">Repetir</string>
+    <string name="tempo_pitch">Tempo y tono</string>
+    <string name="tempo">Tempo</string>
+    <string name="pitch">Tono, semitonos</string>
+    <string name="linked">Vincular tempo y tono</string>
+    <string name="linked_hint">Al acelerar sube el tono, como en el vinilo</string>
+    <string name="reset">Restablecer</string>
+    <string name="delete_track">Eliminar del dispositivo</string>
+
+    <!-- Metadatos -->
+    <string name="meta_title">Título</string>
+    <string name="meta_artist">Artista</string>
+    <string name="meta_album">Álbum</string>
+    <string name="meta_genre">Género</string>
+    <string name="meta_year">Año</string>
+    <string name="meta_added">Añadido</string>
+    <string name="meta_duration">Duración</string>
+    <string name="meta_format">Formato</string>
+    <string name="meta_bitrate">Tasa de bits</string>
+    <string name="meta_samplerate">Frecuencia de muestreo</string>
+    <string name="meta_size">Tamaño</string>
+    <string name="meta_path">Ruta</string>
+
+    <!-- Unidades -->
+    <string name="unit_size_mb">%1$.1f MB</string>
+    <string name="unit_size_kb">%1$.0f KB</string>
+    <string name="unit_bitrate">%1$d kb/s</string>
+    <string name="unit_samplerate">%1$d Hz</string>
+</resources>

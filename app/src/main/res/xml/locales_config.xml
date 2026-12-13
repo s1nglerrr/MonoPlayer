@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Список поддерживаемых языков приложения.
+
+    По умолчанию строки выбираются по языку системы автоматически: Android берёт
+    самый подходящий каталог res/values-<locale> и откатывается на res/values,
+    если совпадения нет.
+
+    Этот файл дополнительно сообщает системе, какие языки поддерживаются, — тогда
+    в «Настройки → Приложения → Mono Player → Язык» появляется выбор языка именно
+    для приложения (Android 13+). Если язык там не выбран, приложение снова
+    следует языку системы.
+
+    При добавлении нового каталога values-<locale> добавьте сюда строку <locale>.
+-->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en" />
+    <locale android:name="ru" />
+    <locale android:name="uk" />
+    <locale android:name="de" />
+    <locale android:name="fr" />
+    <locale android:name="es" />
+    <locale android:name="pl" />
+    <locale android:name="tr" />
+    <locale android:name="zh-CN" />
+    <locale android:name="ja" />
+</locale-config>

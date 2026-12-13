@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 日本語. -->
+<resources>
+
+    <string name="app_name">Mono Player</string>
+
+    <!-- ライブラリ -->
+    <string name="library_title">ミュージック</string>
+    <string name="search">検索</string>
+    <string name="search_hint">曲名</string>
+    <string name="close">閉じる</string>
+    <string name="sort">並び替え</string>
+    <string name="sort_date">追加日順</string>
+    <string name="sort_duration">長さ順</string>
+    <string name="sort_title">タイトル順</string>
+    <string name="sort_artist">アーティスト順</string>
+    <string name="empty_library">曲がまだありません</string>
+    <string name="empty_library_hint">デバイスに音楽を追加すると、ここに自動で表示されます</string>
+    <string name="no_results">見つかりません</string>
+
+    <!-- テーマ -->
+    <string name="theme_system">テーマ：システム</string>
+    <string name="theme_light">テーマ：ライト</string>
+    <string name="theme_dark">テーマ：ダーク</string>
+
+    <!-- 権限 -->
+    <string name="perm_title">音楽へのアクセスが必要です</string>
+    <string name="perm_text">曲を表示するには、このデバイスの音声ファイルへのアクセスが必要です。通知の権限は、通知シェードから再生を操作するために使用します。</string>
+    <string name="perm_grant">許可</string>
+    <string name="perm_settings">設定を開く</string>
+
+    <!-- 代替値 -->
+    <string name="unknown_artist">不明なアーティスト</string>
+    <string name="unknown_album">不明なアルバム</string>
+
+    <!-- 曲の画面 -->
+    <string name="track_info">曲の情報</string>
+    <string name="back">戻る</string>
+    <string name="play">再生</string>
+    <string name="pause">一時停止</string>
+    <string name="next">次へ</string>
+    <string name="previous">前へ</string>
+    <string name="shuffle">シャッフル</string>
+    <string name="repeat">リピート</string>
+    <string name="tempo_pitch">テンポとピッチ</string>
+    <string name="tempo">テンポ</string>
+    <string name="pitch">ピッチ（半音）</string>
+    <string name="linked">テンポとピッチを連動</string>
+    <string name="linked_hint">速くするとピッチが上がります（レコードのように）</string>
+    <string name="reset">リセット</string>
+    <string name="delete_track">デバイスから削除</string>
+
+    <!-- メタデータ -->
+    <string name="meta_title">タイトル</string>
+    <string name="meta_artist">アーティスト</string>
+    <string name="meta_album">アルバム</string>
+    <string name="meta_genre">ジャンル</string>
+    <string name="meta_year">年</string>
+    <string name="meta_added">追加日</string>
+    <string name="meta_duration">長さ</string>
+    <string name="meta_format">形式</string>
+    <string name="meta_bitrate">ビットレート</string>
+    <string name="meta_samplerate">サンプリング周波数</string>
+    <string name="meta_size">サイズ</string>
+    <string name="meta_path">パス</string>
+
+    <!-- 単位 -->
+    <string name="unit_size_mb">%1$.1f MB</string>
+    <string name="unit_size_kb">%1$.0f KB</string>
+    <string name="unit_bitrate">%1$d kb/s</string>
+    <string name="unit_samplerate">%1$d Hz</string>
+</resources>

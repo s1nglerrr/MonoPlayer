@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 简体中文. -->
+<resources>
+
+    <string name="app_name">Mono Player</string>
+
+    <!-- 音乐库 -->
+    <string name="library_title">音乐</string>
+    <string name="search">搜索</string>
+    <string name="search_hint">曲目名称</string>
+    <string name="close">关闭</string>
+    <string name="sort">排序</string>
+    <string name="sort_date">添加日期</string>
+    <string name="sort_duration">时长</string>
+    <string name="sort_title">标题</string>
+    <string name="sort_artist">艺术家</string>
+    <string name="empty_library">还没有曲目</string>
+    <string name="empty_library_hint">把音乐添加到设备后，曲目会自动显示在这里</string>
+    <string name="no_results">未找到内容</string>
+
+    <!-- 主题 -->
+    <string name="theme_system">主题：跟随系统</string>
+    <string name="theme_light">主题：浅色</string>
+    <string name="theme_dark">主题：深色</string>
+
+    <!-- 权限 -->
+    <string name="perm_title">需要访问音乐</string>
+    <string name="perm_text">要显示您的曲目，播放器需要访问此设备上的音频文件。通知权限用于在通知栏中控制播放。</string>
+    <string name="perm_grant">允许</string>
+    <string name="perm_settings">打开设置</string>
+
+    <!-- 默认值 -->
+    <string name="unknown_artist">未知艺术家</string>
+    <string name="unknown_album">未知专辑</string>
+
+    <!-- 曲目页面 -->
+    <string name="track_info">曲目信息</string>
+    <string name="back">返回</string>
+    <string name="play">播放</string>
+    <string name="pause">暂停</string>
+    <string name="next">下一首</string>
+    <string name="previous">上一首</string>
+    <string name="shuffle">随机播放</string>
+    <string name="repeat">循环</string>
+    <string name="tempo_pitch">速度与音调</string>
+    <string name="tempo">速度</string>
+    <string name="pitch">音调（半音）</string>
+    <string name="linked">关联速度与音调</string>
+    <string name="linked_hint">加速会提高音调，就像黑胶唱片</string>
+    <string name="reset">重置</string>
+    <string name="delete_track">从设备删除</string>
+
+    <!-- 元数据 -->
+    <string name="meta_title">标题</string>
+    <string name="meta_artist">艺术家</string>
+    <string name="meta_album">专辑</string>
+    <string name="meta_genre">流派</string>
+    <string name="meta_year">年份</string>
+    <string name="meta_added">添加时间</string>
+    <string name="meta_duration">时长</string>
+    <string name="meta_format">格式</string>
+    <string name="meta_bitrate">比特率</string>
+    <string name="meta_samplerate">采样率</string>
+    <string name="meta_size">大小</string>
+    <string name="meta_path">路径</string>
+
+    <!-- 单位 -->
+    <string name="unit_size_mb">%1$.1f MB</string>
+    <string name="unit_size_kb">%1$.0f KB</string>
+    <string name="unit_bitrate">%1$d kb/s</string>
+    <string name="unit_samplerate">%1$d Hz</string>
+</resources>

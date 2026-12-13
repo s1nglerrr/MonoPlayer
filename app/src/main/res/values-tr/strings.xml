@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Türkçe. -->
+<resources>
+
+    <string name="app_name">Mono Player</string>
+
+    <!-- Kitaplık -->
+    <string name="library_title">Müzik</string>
+    <string name="search">Ara</string>
+    <string name="search_hint">Parça adı</string>
+    <string name="close">Kapat</string>
+    <string name="sort">Sırala</string>
+    <string name="sort_date">Eklenme tarihine göre</string>
+    <string name="sort_duration">Süreye göre</string>
+    <string name="sort_title">Ada göre</string>
+    <string name="sort_artist">Sanatçıya göre</string>
+    <string name="empty_library">Henüz parça yok</string>
+    <string name="empty_library_hint">Cihazınıza müzik ekleyin — burada otomatik olarak görünecek</string>
+    <string name="no_results">Sonuç bulunamadı</string>
+
+    <!-- Tema -->
+    <string name="theme_system">Tema: sistem</string>
+    <string name="theme_light">Tema: açık</string>
+    <string name="theme_dark">Tema: koyu</string>
+
+    <!-- İzinler -->
+    <string name="perm_title">Müzik erişimi gerekli</string>
+    <string name="perm_text">Parçalarınızı göstermek için oynatıcının bu cihazdaki ses dosyalarına erişmesi gerekiyor. Bildirim izni, oynatmayı bildirim panelinden kontrol etmek için gereklidir.</string>
+    <string name="perm_grant">İzin ver</string>
+    <string name="perm_settings">Ayarları aç</string>
+
+    <!-- Yedek değerler -->
+    <string name="unknown_artist">Bilinmeyen sanatçı</string>
+    <string name="unknown_album">Bilinmeyen albüm</string>
+
+    <!-- Parça ekranı -->
+    <string name="track_info">Parça hakkında</string>
+    <string name="back">Geri</string>
+    <string name="play">Çal</string>
+    <string name="pause">Duraklat</string>
+    <string name="next">Sonraki</string>
+    <string name="previous">Önceki</string>
+    <string name="shuffle">Karıştır</string>
+    <string name="repeat">Tekrarla</string>
+    <string name="tempo_pitch">Tempo ve perde</string>
+    <string name="tempo">Tempo</string>
+    <string name="pitch">Perde, yarım ton</string>
+    <string name="linked">Tempo ve perdeyi bağla</string>
+    <string name="linked_hint">Hızlandıkça perde yükselir, plak gibi</string>
+    <string name="reset">Sıfırla</string>
+    <string name="delete_track">Cihazdan sil</string>
+
+    <!-- Meta veriler -->
+    <string name="meta_title">Ad</string>
+    <string name="meta_artist">Sanatçı</string>
+    <string name="meta_album">Albüm</string>
+    <string name="meta_genre">Tür</string>
+    <string name="meta_year">Yıl</string>
+    <string name="meta_added">Eklendi</string>
+    <string name="meta_duration">Süre</string>
+    <string name="meta_format">Biçim</string>
+    <string name="meta_bitrate">Bit hızı</string>
+    <string name="meta_samplerate">Örnekleme hızı</string>
+    <string name="meta_size">Boyut</string>
+    <string name="meta_path">Yol</string>
+
+    <!-- Birimler -->
+    <string name="unit_size_mb">%1$.1f MB</string>
+    <string name="unit_size_kb">%1$.0f KB</string>
+    <string name="unit_bitrate">%1$d kb/s</string>
+    <string name="unit_samplerate">%1$d Hz</string>
+</resources>

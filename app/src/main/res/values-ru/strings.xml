@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Русский. -->
+<resources>
+
+    <string name="app_name">Mono Player</string>
+
+    <!-- Библиотека -->
+    <string name="library_title">Музыка</string>
+    <string name="search">Поиск</string>
+    <string name="search_hint">Название трека</string>
+    <string name="close">Закрыть</string>
+    <string name="sort">Сортировка</string>
+    <string name="sort_date">По дате добавления</string>
+    <string name="sort_duration">По длительности</string>
+    <string name="sort_title">По названию</string>
+    <string name="sort_artist">По исполнителю</string>
+    <string name="empty_library">Пока нет треков</string>
+    <string name="empty_library_hint">Добавьте музыку на устройство — она появится здесь автоматически</string>
+    <string name="no_results">Ничего не найдено</string>
+
+    <!-- Тема -->
+    <string name="theme_system">Тема: системная</string>
+    <string name="theme_light">Тема: светлая</string>
+    <string name="theme_dark">Тема: тёмная</string>
+
+    <!-- Разрешения -->
+    <string name="perm_title">Нужен доступ к музыке</string>
+    <string name="perm_text">Чтобы показать ваши треки, плееру нужен доступ к аудиофайлам на этом устройстве. Разрешение на уведомления нужно, чтобы управлять воспроизведением из шторки.</string>
+    <string name="perm_grant">Разрешить</string>
+    <string name="perm_settings">Открыть настройки</string>
+
+    <!-- Подстановки -->
+    <string name="unknown_artist">Неизвестный исполнитель</string>
+    <string name="unknown_album">Неизвестный альбом</string>
+
+    <!-- Экран трека -->
+    <string name="track_info">О треке</string>
+    <string name="back">Назад</string>
+    <string name="play">Играть</string>
+    <string name="pause">Пауза</string>
+    <string name="next">Следующий</string>
+    <string name="previous">Предыдущий</string>
+    <string name="shuffle">Перемешать</string>
+    <string name="repeat">Повтор</string>
+    <string name="tempo_pitch">Темп и высота тона</string>
+    <string name="tempo">Темп</string>
+    <string name="pitch">Тон, полутона</string>
+    <string name="linked">Связывать темп и тон</string>
+    <string name="linked_hint">При ускорении тон повышается, как на виниле</string>
+    <string name="reset">Сбросить</string>
+    <string name="delete_track">Удалить с устройства</string>
+
+    <!-- Метаданные -->
+    <string name="meta_title">Название</string>
+    <string name="meta_artist">Исполнитель</string>
+    <string name="meta_album">Альбом</string>
+    <string name="meta_genre">Жанр</string>
+    <string name="meta_year">Год</string>
+    <string name="meta_added">Добавлен</string>
+    <string name="meta_duration">Длительность</string>
+    <string name="meta_format">Формат</string>
+    <string name="meta_bitrate">Битрейт</string>
+    <string name="meta_samplerate">Частота дискретизации</string>
+    <string name="meta_size">Размер</string>
+    <string name="meta_path">Путь</string>
+
+    <!-- Единицы -->
+    <string name="unit_size_mb">%1$.1f МБ</string>
+    <string name="unit_size_kb">%1$.0f КБ</string>
+    <string name="unit_bitrate">%1$d кбит/с</string>
+    <string name="unit_samplerate">%1$d Гц</string>
+</resources>

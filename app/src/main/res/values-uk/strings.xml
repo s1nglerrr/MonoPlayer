@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Українська. -->
+<resources>
+
+    <string name="app_name">Mono Player</string>
+
+    <!-- Бібліотека -->
+    <string name="library_title">Музика</string>
+    <string name="search">Пошук</string>
+    <string name="search_hint">Назва треку</string>
+    <string name="close">Закрити</string>
+    <string name="sort">Сортування</string>
+    <string name="sort_date">За датою додавання</string>
+    <string name="sort_duration">За тривалістю</string>
+    <string name="sort_title">За назвою</string>
+    <string name="sort_artist">За виконавцем</string>
+    <string name="empty_library">Поки що немає треків</string>
+    <string name="empty_library_hint">Додайте музику на пристрій — вона з’явиться тут автоматично</string>
+    <string name="no_results">Нічого не знайдено</string>
+
+    <!-- Тема -->
+    <string name="theme_system">Тема: системна</string>
+    <string name="theme_light">Тема: світла</string>
+    <string name="theme_dark">Тема: темна</string>
+
+    <!-- Дозволи -->
+    <string name="perm_title">Потрібен доступ до музики</string>
+    <string name="perm_text">Щоб показувати ваші треки, плеєру потрібен доступ до аудіофайлів на цьому пристрої. Дозвіл на сповіщення потрібен, щоб керувати відтворенням із панелі сповіщень.</string>
+    <string name="perm_grant">Дозволити</string>
+    <string name="perm_settings">Відкрити налаштування</string>
+
+    <!-- Підстановки -->
+    <string name="unknown_artist">Невідомий виконавець</string>
+    <string name="unknown_album">Невідомий альбом</string>
+
+    <!-- Екран треку -->
+    <string name="track_info">Про трек</string>
+    <string name="back">Назад</string>
+    <string name="play">Відтворити</string>
+    <string name="pause">Пауза</string>
+    <string name="next">Наступний</string>
+    <string name="previous">Попередній</string>
+    <string name="shuffle">Перемішати</string>
+    <string name="repeat">Повтор</string>
+    <string name="tempo_pitch">Темп і висота тону</string>
+    <string name="tempo">Темп</string>
+    <string name="pitch">Тон, півтони</string>
+    <string name="linked">Пов’язувати темп і тон</string>
+    <string name="linked_hint">Під час прискорення тон підвищується, як на вінілі</string>
+    <string name="reset">Скинути</string>
+    <string name="delete_track">Видалити з пристрою</string>
+
+    <!-- Метадані -->
+    <string name="meta_title">Назва</string>
+    <string name="meta_artist">Виконавець</string>
+    <string name="meta_album">Альбом</string>
+    <string name="meta_genre">Жанр</string>
+    <string name="meta_year">Рік</string>
+    <string name="meta_added">Додано</string>
+    <string name="meta_duration">Тривалість</string>
+    <string name="meta_format">Формат</string>
+    <string name="meta_bitrate">Бітрейт</string>
+    <string name="meta_samplerate">Частота дискретизації</string>
+    <string name="meta_size">Розмір</string>
+    <string name="meta_path">Шлях</string>
+
+    <!-- Одиниці -->
+    <string name="unit_size_mb">%1$.1f МБ</string>
+    <string name="unit_size_kb">%1$.0f КБ</string>
+    <string name="unit_bitrate">%1$d кбіт/с</string>
+    <string name="unit_samplerate">%1$d Гц</string>
+</resources>
