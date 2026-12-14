@@ -64,6 +64,10 @@
     <string name="meta_size">Boyut</string>
     <string name="meta_path">Yol</string>
 
+    <string name="equalizer">Ekolayzır</string>
+    <string name="stereo_width">Stereo genişliği</string>
+    <string name="virtualizer">Sanallaştırıcı</string>
+
     <!-- Birimler -->
     <string name="unit_size_mb">%1$.1f MB</string>
     <string name="unit_size_kb">%1$.0f KB</string>

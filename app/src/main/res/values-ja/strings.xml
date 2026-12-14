@@ -64,6 +64,10 @@
     <string name="meta_size">サイズ</string>
     <string name="meta_path">パス</string>
 
+    <string name="equalizer">イコライザー</string>
+    <string name="stereo_width">ステレオ幅</string>
+    <string name="virtualizer">バーチャライザー</string>
+
     <!-- 単位 -->
     <string name="unit_size_mb">%1$.1f MB</string>
     <string name="unit_size_kb">%1$.0f KB</string>

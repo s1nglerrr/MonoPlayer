@@ -70,6 +70,11 @@
     <string name="meta_samplerate">Sample rate</string>
     <string name="meta_size">Size</string>
     <string name="meta_path">Path</string>
+    
+    <!-- Equalizer screen -->
+    <string name="equalizer">Equalizer</string>
+    <string name="stereo_width">Stereo width</string>
+    <string name="virtualizer">Virtualizer</string>
 
     <!-- Units -->
     <string name="unit_size_mb">%1$.1f MB</string>

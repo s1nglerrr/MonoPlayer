@@ -297,13 +297,6 @@ private fun TrackItem(
             style = MaterialTheme.typography.labelMedium,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
-        IconButton(onClick = onInfo, modifier = Modifier.size(40.dp)) {
-            Icon(
-                Icons.Rounded.Info,
-                contentDescription = stringResource(R.string.track_info),
-                tint = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-        }
     }
 }
 

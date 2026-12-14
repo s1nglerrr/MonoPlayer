@@ -64,6 +64,10 @@
     <string name="meta_size">Rozmiar</string>
     <string name="meta_path">Ścieżka</string>
 
+    <string name="equalizer">Equalizer</string>
+    <string name="stereo_width">Szerokość stereo</string>
+    <string name="virtualizer">Wirtualizator</string>
+
     <!-- Jednostki -->
     <string name="unit_size_mb">%1$.1f MB</string>
     <string name="unit_size_kb">%1$.0f KB</string>

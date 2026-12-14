@@ -64,6 +64,10 @@
     <string name="meta_size">大小</string>
     <string name="meta_path">路径</string>
 
+    <string name="equalizer">均衡器</string>
+    <string name="stereo_width">立体声宽度</string>
+    <string name="virtualizer">虚拟环绕</string>
+
     <!-- 单位 -->
     <string name="unit_size_mb">%1$.1f MB</string>
     <string name="unit_size_kb">%1$.0f KB</string>

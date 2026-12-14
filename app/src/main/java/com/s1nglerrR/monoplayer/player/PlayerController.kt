@@ -10,6 +10,7 @@ import androidx.media3.common.Player
 import androidx.media3.session.MediaController
 import androidx.media3.session.SessionToken
 import com.s1nglerrR.monoplayer.data.SettingsStore
+import com.s1nglerrR.monoplayer.domain.EqSettings
 import com.s1nglerrR.monoplayer.domain.Track
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CoroutineScope
@@ -107,6 +108,7 @@ class PlayerController @Inject constructor(
         c.setPlaybackParameters(PlaybackParameters(desiredSpeed, desiredPitch))
         c.shuffleModeEnabled = s.shuffle
         c.repeatMode = s.repeatMode
+        c.sendCustomCommand(AudioFxCommands.SET, AudioFxCommands.toBundle(s.eq))
         c.addListener(listener)
         publish()
     }
@@ -207,6 +209,11 @@ class PlayerController @Inject constructor(
             Player.REPEAT_MODE_ALL -> Player.REPEAT_MODE_ONE
             else -> Player.REPEAT_MODE_OFF
         }
+    }
+
+    /** Передаёт параметры эквалайзера/стерео/виртуализатора в сервис воспроизведения. */
+    fun setEq(eq: EqSettings) {
+        controller?.sendCustomCommand(AudioFxCommands.SET, AudioFxCommands.toBundle(eq))
     }
 
     fun setTempoPitch(speed: Float, pitch: Float) {

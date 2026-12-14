@@ -9,6 +9,7 @@ import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import com.s1nglerrR.monoplayer.domain.AppSettings
+import com.s1nglerrR.monoplayer.domain.EqSettings
 import com.s1nglerrR.monoplayer.domain.SortField
 import com.s1nglerrR.monoplayer.domain.SortOption
 import com.s1nglerrR.monoplayer.domain.ThemeMode
@@ -35,6 +36,10 @@ class SettingsStore @Inject constructor(
         val REPEAT = intPreferencesKey("repeat")
         val LAST_ID = longPreferencesKey("last_id")
         val LAST_POS = longPreferencesKey("last_pos")
+        val EQ_ON = booleanPreferencesKey("eq_on")
+        val EQ_GAINS = stringPreferencesKey("eq_gains")
+        val EQ_WIDTH = floatPreferencesKey("eq_width")
+        val EQ_VIRT = floatPreferencesKey("eq_virt")
     }
 
     val settings: Flow<AppSettings> = context.dataStore.data.map { p ->
@@ -51,6 +56,12 @@ class SettingsStore @Inject constructor(
             repeatMode = p[K.REPEAT] ?: 0,
             lastTrackId = p[K.LAST_ID] ?: -1L,
             lastPositionMs = p[K.LAST_POS] ?: 0L,
+            eq = EqSettings(
+                enabled = p[K.EQ_ON] ?: true,
+                gains = parseGains(p[K.EQ_GAINS]),
+                stereoWidth = p[K.EQ_WIDTH] ?: 1f,
+                virtualizer = p[K.EQ_VIRT] ?: 0f,
+            ),
         )
     }
 
@@ -78,6 +89,21 @@ class SettingsStore @Inject constructor(
             it[K.SHUFFLE] = shuffle
             it[K.REPEAT] = repeatMode
         }
+    }
+
+    suspend fun setEq(eq: EqSettings) {
+        context.dataStore.edit {
+            it[K.EQ_ON] = eq.enabled
+            it[K.EQ_GAINS] = eq.gains.joinToString(",")
+            it[K.EQ_WIDTH] = eq.stereoWidth
+            it[K.EQ_VIRT] = eq.virtualizer
+        }
+    }
+
+    private fun parseGains(s: String?): List<Float> {
+        val default = EqSettings().gains
+        val parsed = s?.split(',')?.mapNotNull { it.toFloatOrNull() } ?: return default
+        return if (parsed.size == default.size) parsed else default
     }
 
     suspend fun saveLast(trackId: Long, positionMs: Long) {

@@ -34,6 +34,7 @@ import com.s1nglerrR.monoplayer.R
 import com.s1nglerrR.monoplayer.domain.Track
 import com.s1nglerrR.monoplayer.ui.library.LibraryScreen
 import com.s1nglerrR.monoplayer.ui.library.LibraryViewModel
+import com.s1nglerrR.monoplayer.ui.player.EqualizerScreen
 import com.s1nglerrR.monoplayer.ui.player.TrackDetailScreen
 
 private fun hasAudioPermission(context: Context) =
@@ -84,6 +85,7 @@ fun AppRoot(vm: LibraryViewModel) {
 @Composable
 private fun MainContent(vm: LibraryViewModel) {
     val detail by vm.detailTrack.collectAsStateWithLifecycle()
+    val eqOpen by vm.eqOpen.collectAsStateWithLifecycle()
     var last by remember { mutableStateOf<Track?>(null) }
     val d = detail
     if (d != null) last = d
@@ -96,6 +98,13 @@ private fun MainContent(vm: LibraryViewModel) {
             exit = slideOutVertically { it } + fadeOut(),
         ) {
             last?.let { TrackDetailScreen(vm, it) }
+        }
+        AnimatedVisibility(
+            visible = eqOpen,
+            enter = slideInVertically { it } + fadeIn(),
+            exit = slideOutVertically { it } + fadeOut(),
+        ) {
+            EqualizerScreen(vm)
         }
     }
 }

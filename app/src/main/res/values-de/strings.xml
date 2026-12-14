@@ -64,6 +64,10 @@
     <string name="meta_size">Größe</string>
     <string name="meta_path">Pfad</string>
 
+    <string name="equalizer">Equalizer</string>
+    <string name="stereo_width">Stereobreite</string>
+    <string name="virtualizer">Virtualizer</string>
+
     <!-- Einheiten -->
     <string name="unit_size_mb">%1$.1f MB</string>
     <string name="unit_size_kb">%1$.0f KB</string>

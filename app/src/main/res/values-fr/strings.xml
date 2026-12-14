@@ -64,6 +64,10 @@
     <string name="meta_size">Taille</string>
     <string name="meta_path">Chemin</string>
 
+    <string name="equalizer">Égaliseur</string>
+    <string name="stereo_width">Largeur stéréo</string>
+    <string name="virtualizer">Virtualiseur</string>
+
     <!-- Unités -->
     <string name="unit_size_mb">%1$.1f Mo</string>
     <string name="unit_size_kb">%1$.0f Ko</string>

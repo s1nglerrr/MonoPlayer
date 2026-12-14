@@ -64,6 +64,10 @@
     <string name="meta_size">Размер</string>
     <string name="meta_path">Путь</string>
 
+    <string name="equalizer">Эквалайзер</string>
+    <string name="stereo_width">Ширина стерео</string>
+    <string name="virtualizer">Виртуализатор</string>
+
     <!-- Единицы -->
     <string name="unit_size_mb">%1$.1f МБ</string>
     <string name="unit_size_kb">%1$.0f КБ</string>

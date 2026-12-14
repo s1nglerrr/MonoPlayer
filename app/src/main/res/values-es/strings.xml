@@ -64,6 +64,10 @@
     <string name="meta_size">Tamaño</string>
     <string name="meta_path">Ruta</string>
 
+    <string name="equalizer">Ecualizador</string>
+    <string name="stereo_width">Ancho estéreo</string>
+    <string name="virtualizer">Virtualizador</string>
+
     <!-- Unidades -->
     <string name="unit_size_mb">%1$.1f MB</string>
     <string name="unit_size_kb">%1$.0f KB</string>

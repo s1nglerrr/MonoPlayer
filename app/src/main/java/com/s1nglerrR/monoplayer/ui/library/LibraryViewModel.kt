@@ -7,6 +7,7 @@ import com.s1nglerrR.monoplayer.data.SettingsStore
 import com.s1nglerrR.monoplayer.data.TrackDetails
 import com.s1nglerrR.monoplayer.data.TrackRepository
 import com.s1nglerrR.monoplayer.domain.AppSettings
+import com.s1nglerrR.monoplayer.domain.EqSettings
 import com.s1nglerrR.monoplayer.domain.SortField
 import com.s1nglerrR.monoplayer.domain.SortOption
 import com.s1nglerrR.monoplayer.domain.ThemeMode
@@ -175,7 +176,15 @@ class LibraryViewModel @Inject constructor(
     }
 
     fun openDetail(id: Long) { _detailId.value = id }
-    fun closeDetail() { _detailId.value = null }
+    fun closeDetail() {
+        _detailId.value = null
+        _eqOpen.value = false
+    }
+
+    private val _eqOpen = MutableStateFlow(false)
+    val eqOpen: StateFlow<Boolean> = _eqOpen.asStateFlow()
+    fun openEq() { _eqOpen.value = true }
+    fun closeEq() { _eqOpen.value = false }
 
     /** Вызывается после успешного удаления файла с устройства. */
     fun onTrackDeleted(track: Track) {
@@ -196,6 +205,11 @@ class LibraryViewModel @Inject constructor(
     fun setTempoPitch(tempo: Float, semitones: Float, linked: Boolean, save: Boolean) {
         applyParams(tempo, semitones, linked)
         if (save) viewModelScope.launch { settingsStore.setTempoPitch(tempo, semitones, linked) }
+    }
+
+    fun setEq(eq: EqSettings, save: Boolean) {
+        player.setEq(eq)
+        if (save) viewModelScope.launch { settingsStore.setEq(eq) }
     }
 
     private fun applyParams(tempo: Float, semitones: Float, linked: Boolean) {

@@ -96,6 +96,16 @@ fun TrackDetailScreen(vm: LibraryViewModel, track: Track) {
                 Spacer(Modifier.width(8.dp))
                 Text(stringResource(R.string.tempo_pitch))
             }
+            Spacer(Modifier.height(12.dp))
+            OutlinedButton(
+                onClick = vm::openEq,
+                shape = CircleShape,
+                modifier = Modifier.fillMaxWidth().height(52.dp),
+            ) {
+                Icon(Icons.Rounded.Equalizer, contentDescription = null)
+                Spacer(Modifier.width(8.dp))
+                Text(stringResource(R.string.equalizer))
+            }
         } else {
             Button(
                 onClick = { vm.onTrackClick(track) },
@@ -335,7 +345,7 @@ private fun TempoPitchSheet(
 }
 
 @Composable
-private fun LabeledSlider(
+internal fun LabeledSlider(
     label: String,
     valueText: String,
     value: Float,
