@@ -23,6 +23,10 @@
     <string name="theme_light">Tema: açık</string>
     <string name="theme_dark">Tema: koyu</string>
 
+    <!-- Headset buttons -->
+    <string name="headset_ignore_off">Kulaklık tuşları: yok sayma kapalı</string>
+    <string name="headset_ignore_on">Kulaklık tuşları: yok sayma açık</string>
+
     <!-- İzinler -->
     <string name="perm_title">Müzik erişimi gerekli</string>
     <string name="perm_text">Parçalarınızı göstermek için oynatıcının bu cihazdaki ses dosyalarına erişmesi gerekiyor. Bildirim izni, oynatmayı bildirim panelinden kontrol etmek için gereklidir.</string>

@@ -70,6 +70,8 @@ fun LibraryScreen(vm: LibraryViewModel) {
                 },
                 onSort = { showSort = true },
                 onTheme = vm::cycleTheme,
+                ignoreHeadset = settings.ignoreHeadsetButtons,
+                onIgnoreHeadset = vm::toggleIgnoreHeadset,
             )
         },
         bottomBar = {
@@ -171,6 +173,8 @@ private fun LibraryTopBar(
     onToggleSearch: () -> Unit,
     onSort: () -> Unit,
     onTheme: () -> Unit,
+    ignoreHeadset: Boolean,
+    onIgnoreHeadset: () -> Unit,
 ) {
     Column(
         Modifier
@@ -202,6 +206,18 @@ private fun LibraryTopBar(
                     ThemeMode.DARK -> Icons.Rounded.DarkMode to R.string.theme_dark
                 }
                 Icon(icon, contentDescription = stringResource(desc))
+            }
+            Spacer(Modifier.width(8.dp))
+            FilledTonalIconButton(onClick = onIgnoreHeadset) {
+                Icon(
+                    if (ignoreHeadset) Icons.Rounded.HeadsetOff else Icons.Rounded.Headphones,
+                    contentDescription = stringResource(
+                        if (ignoreHeadset) R.string.headset_ignore_on
+                        else R.string.headset_ignore_off
+                    ),
+                    tint = if (ignoreHeadset) MaterialTheme.colorScheme.primary
+                    else MaterialTheme.colorScheme.onSurfaceVariant,
+                )
             }
         }
         AnimatedVisibility(searchOpen) {

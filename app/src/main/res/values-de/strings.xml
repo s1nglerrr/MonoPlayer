@@ -23,6 +23,10 @@
     <string name="theme_light">Design: hell</string>
     <string name="theme_dark">Design: dunkel</string>
 
+    <!-- Headset buttons -->
+    <string name="headset_ignore_off">Kopfhörertasten: Ignorieren aus</string>
+    <string name="headset_ignore_on">Kopfhörertasten: Ignorieren an</string>
+
     <!-- Berechtigungen -->
     <string name="perm_title">Zugriff auf Musik erforderlich</string>
     <string name="perm_text">Um deine Titel anzuzeigen, braucht der Player Zugriff auf die Audiodateien dieses Geräts. Die Benachrichtigungsberechtigung wird benötigt, um die Wiedergabe über die Benachrichtigungsleiste zu steuern.</string>

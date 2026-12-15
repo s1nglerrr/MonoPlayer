@@ -23,6 +23,10 @@
     <string name="theme_light">主题：浅色</string>
     <string name="theme_dark">主题：深色</string>
 
+    <!-- Headset buttons -->
+    <string name="headset_ignore_off">耳机按键：忽略关闭</string>
+    <string name="headset_ignore_on">耳机按键：忽略开启</string>
+
     <!-- 权限 -->
     <string name="perm_title">需要访问音乐</string>
     <string name="perm_text">要显示您的曲目，播放器需要访问此设备上的音频文件。通知权限用于在通知栏中控制播放。</string>

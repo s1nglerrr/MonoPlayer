@@ -23,6 +23,10 @@
     <string name="theme_light">Motyw: jasny</string>
     <string name="theme_dark">Motyw: ciemny</string>
 
+    <!-- Headset buttons -->
+    <string name="headset_ignore_off">Przyciski słuchawek: ignorowanie wyłączone</string>
+    <string name="headset_ignore_on">Przyciski słuchawek: ignorowanie włączone</string>
+
     <!-- Uprawnienia -->
     <string name="perm_title">Wymagany dostęp do muzyki</string>
     <string name="perm_text">Aby pokazać utwory, odtwarzacz potrzebuje dostępu do plików audio na tym urządzeniu. Uprawnienie do powiadomień jest potrzebne do sterowania odtwarzaniem z panelu powiadomień.</string>

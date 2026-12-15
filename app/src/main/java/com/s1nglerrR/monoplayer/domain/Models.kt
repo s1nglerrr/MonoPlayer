@@ -20,6 +20,8 @@ data class AppSettings(
     val lastTrackId: Long = -1L,
     val lastPositionMs: Long = 0L,
     val eq: EqSettings = EqSettings(),
+    /** Игнорировать кнопки наушников (не реагировать на play/pause/next на пульте гарнитуры). */
+    val ignoreHeadsetButtons: Boolean = false,
 )
 
 /** Центральные частоты 10 полос эквалайзера, Гц. */

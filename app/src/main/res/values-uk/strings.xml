@@ -23,6 +23,10 @@
     <string name="theme_light">Тема: світла</string>
     <string name="theme_dark">Тема: темна</string>
 
+    <!-- Headset buttons -->
+    <string name="headset_ignore_off">Кнопки навушників: ігнор вимкнено</string>
+    <string name="headset_ignore_on">Кнопки навушників: ігнор увімкнено</string>
+
     <!-- Дозволи -->
     <string name="perm_title">Потрібен доступ до музики</string>
     <string name="perm_text">Щоб показувати ваші треки, плеєру потрібен доступ до аудіофайлів на цьому пристрої. Дозвіл на сповіщення потрібен, щоб керувати відтворенням із панелі сповіщень.</string>

@@ -20,11 +20,19 @@ import androidx.media3.session.SessionResult
 import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
 import com.s1nglerrR.monoplayer.MainActivity
+import com.s1nglerrR.monoplayer.data.SettingsStore
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
 
 @OptIn(UnstableApi::class)
 class PlaybackService : MediaSessionService() {
 
     private var session: MediaSession? = null
+
+    /** Служебная область для разового чтения настроек при старте сервиса. */
+    private val serviceScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
     /** Эквалайзер / ширина стерео / виртуализатор — вшиты в аудио-цепочку плеера. */
     private val fx = AudioFxProcessor()
@@ -40,6 +48,22 @@ class PlaybackService : MediaSessionService() {
             return MediaSession.ConnectionResult.AcceptedResultBuilder(session)
                 .setAvailableSessionCommands(commands)
                 .build()
+        }
+
+        override fun onMediaButtonEvent(
+            session: MediaSession,
+            controller: MediaSession.ControllerInfo,
+            intent: Intent,
+        ): Boolean {
+            // Кнопка гарнитуры (наушники): если функция включена — проглатываем событие,
+            // плеер не должен ни ставить треки на паузу, ни переключать их.
+            // Флаг читается на каждое нажатие — переключатель в UI действует сразу.
+            if (intent.action == Intent.ACTION_MEDIA_BUTTON && SettingsStore.ignoreHeadsetButtonsStatic) {
+                // true — событие поглощено, Media3 его не обрабатывает.
+                return true
+            }
+            // false — Media3 обработает событие сам (как и раньше).
+            return false
         }
 
         override fun onCustomCommand(
@@ -58,6 +82,10 @@ class PlaybackService : MediaSessionService() {
 
     override fun onCreate() {
         super.onCreate()
+
+        // На случай, если сервис поднят системой раньше, чем приложение прочло настройки:
+        // подтягиваем сохранённое значение флага игнорирования кнопок наушников.
+        serviceScope.launch { SettingsStore.loadIgnoreHeadset(applicationContext) }
 
         val renderers = object : DefaultRenderersFactory(this) {
             override fun buildAudioSink(

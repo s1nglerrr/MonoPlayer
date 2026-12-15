@@ -23,6 +23,10 @@
     <string name="theme_light">Thème : clair</string>
     <string name="theme_dark">Thème : sombre</string>
 
+    <!-- Headset buttons -->
+    <string name="headset_ignore_off">Boutiques du casque : ignorer désactivé</string>
+    <string name="headset_ignore_on">Boutiques du casque : ignorer activé</string>
+
     <!-- Autorisations -->
     <string name="perm_title">Accès à la musique requis</string>
     <string name="perm_text">Pour afficher vos morceaux, le lecteur a besoin d’accéder aux fichiers audio de cet appareil. L’autorisation de notification permet de contrôler la lecture depuis le panneau de notifications.</string>

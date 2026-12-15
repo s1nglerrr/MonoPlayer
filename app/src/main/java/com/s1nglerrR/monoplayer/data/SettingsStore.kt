@@ -15,6 +15,7 @@ import com.s1nglerrR.monoplayer.domain.SortOption
 import com.s1nglerrR.monoplayer.domain.ThemeMode
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import javax.inject.Inject
 import javax.inject.Singleton
@@ -40,6 +41,25 @@ class SettingsStore @Inject constructor(
         val EQ_GAINS = stringPreferencesKey("eq_gains")
         val EQ_WIDTH = floatPreferencesKey("eq_width")
         val EQ_VIRT = floatPreferencesKey("eq_virt")
+        val IGNORE_HEADSET = booleanPreferencesKey("ignore_headset_buttons")
+    }
+
+    companion object {
+        /**
+         * Актуальное значение флага игнорирования кнопок наушников — зеркало настройки
+         * для [com.s1nglerrR.monoplayer.player.PlaybackService], который живёт в отдельном
+         * процессе с MediaSession и не может подписываться на DataStore.
+         */
+        @Volatile
+        var ignoreHeadsetButtonsStatic: Boolean = false
+
+        /**
+         * Читает сохранённое значение флага из DataStore и обновляет его зеркало.
+         * Вызывается сервисом при старте, если настройки в этом процессе ещё не читались.
+         */
+        suspend fun loadIgnoreHeadset(context: Context) {
+            ignoreHeadsetButtonsStatic = context.dataStore.data.first()[K.IGNORE_HEADSET] ?: false
+        }
     }
 
     val settings: Flow<AppSettings> = context.dataStore.data.map { p ->
@@ -62,7 +82,8 @@ class SettingsStore @Inject constructor(
                 stereoWidth = p[K.EQ_WIDTH] ?: 1f,
                 virtualizer = p[K.EQ_VIRT] ?: 0f,
             ),
-        )
+            ignoreHeadsetButtons = p[K.IGNORE_HEADSET] ?: false,
+        ).also { ignoreHeadsetButtonsStatic = it.ignoreHeadsetButtons }
     }
 
     suspend fun setTheme(mode: ThemeMode) {
@@ -98,6 +119,11 @@ class SettingsStore @Inject constructor(
             it[K.EQ_WIDTH] = eq.stereoWidth
             it[K.EQ_VIRT] = eq.virtualizer
         }
+    }
+
+    suspend fun setIgnoreHeadsetButtons(ignore: Boolean) {
+        context.dataStore.edit { it[K.IGNORE_HEADSET] = ignore }
+        ignoreHeadsetButtonsStatic = ignore
     }
 
     private fun parseGains(s: String?): List<Float> {

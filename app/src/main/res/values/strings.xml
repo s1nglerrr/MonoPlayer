@@ -30,6 +30,10 @@
     <string name="theme_light">Theme: light</string>
     <string name="theme_dark">Theme: dark</string>
 
+    <!-- Headset buttons -->
+    <string name="headset_ignore_off">Headset buttons: ignore off</string>
+    <string name="headset_ignore_on">Headset buttons: ignore on</string>
+
     <!-- Permissions -->
     <string name="perm_title">Music access required</string>
     <string name="perm_text">To show your tracks, the player needs access to the audio files on this device. The notification permission is needed to control playback from the notification shade.</string>

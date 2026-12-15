@@ -200,6 +200,13 @@ class LibraryViewModel @Inject constructor(
     fun toggleShuffle() = player.toggleShuffle()
     fun cycleRepeat() = player.cycleRepeat()
 
+    /** Включает/выключает игнорирование кнопок наушников. */
+    fun toggleIgnoreHeadset() {
+        val new = !settings.value.ignoreHeadsetButtons
+        player.setIgnoreHeadsetButtons(new)
+        viewModelScope.launch { settingsStore.setIgnoreHeadsetButtons(new) }
+    }
+
     suspend fun readDetails(track: Track): TrackDetails = metadata.read(track)
 
     fun setTempoPitch(tempo: Float, semitones: Float, linked: Boolean, save: Boolean) {

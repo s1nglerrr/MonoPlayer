@@ -23,6 +23,10 @@
     <string name="theme_light">Tema: claro</string>
     <string name="theme_dark">Tema: oscuro</string>
 
+    <!-- Headset buttons -->
+    <string name="headset_ignore_off">Botones de los auriculares: ignorar desactivado</string>
+    <string name="headset_ignore_on">Botones de los auriculares: ignorar activado</string>
+
     <!-- Permisos -->
     <string name="perm_title">Se requiere acceso a la música</string>
     <string name="perm_text">Para mostrar tus pistas, el reproductor necesita acceso a los archivos de audio de este dispositivo. El permiso de notificaciones permite controlar la reproducción desde el panel de notificaciones.</string>

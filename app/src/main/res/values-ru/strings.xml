@@ -23,6 +23,10 @@
     <string name="theme_light">Тема: светлая</string>
     <string name="theme_dark">Тема: тёмная</string>
 
+    <!-- Кнопки наушников -->
+    <string name="headset_ignore_off">Кнопки наушников: игнор выключен</string>
+    <string name="headset_ignore_on">Кнопки наушников: игнор включён</string>
+
     <!-- Разрешения -->
     <string name="perm_title">Нужен доступ к музыке</string>
     <string name="perm_text">Чтобы показать ваши треки, плееру нужен доступ к аудиофайлам на этом устройстве. Разрешение на уведомления нужно, чтобы управлять воспроизведением из шторки.</string>

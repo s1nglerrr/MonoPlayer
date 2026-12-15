@@ -23,6 +23,10 @@
     <string name="theme_light">テーマ：ライト</string>
     <string name="theme_dark">テーマ：ダーク</string>
 
+    <!-- Headset buttons -->
+    <string name="headset_ignore_off">イヤホンのボタン：無視オフ</string>
+    <string name="headset_ignore_on">イヤホンのボタン：無視オン</string>
+
     <!-- 権限 -->
     <string name="perm_title">音楽へのアクセスが必要です</string>
     <string name="perm_text">曲を表示するには、このデバイスの音声ファイルへのアクセスが必要です。通知の権限は、通知シェードから再生を操作するために使用します。</string>

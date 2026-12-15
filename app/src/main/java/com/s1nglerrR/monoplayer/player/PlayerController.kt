@@ -109,6 +109,8 @@ class PlayerController @Inject constructor(
         c.shuffleModeEnabled = s.shuffle
         c.repeatMode = s.repeatMode
         c.sendCustomCommand(AudioFxCommands.SET, AudioFxCommands.toBundle(s.eq))
+        // Первичная синхронизация флага игнорирования кнопок наушников с сервисом
+        SettingsStore.ignoreHeadsetButtonsStatic = s.ignoreHeadsetButtons
         c.addListener(listener)
         publish()
     }
@@ -214,6 +216,14 @@ class PlayerController @Inject constructor(
     /** Передаёт параметры эквалайзера/стерео/виртуализатора в сервис воспроизведения. */
     fun setEq(eq: EqSettings) {
         controller?.sendCustomCommand(AudioFxCommands.SET, AudioFxCommands.toBundle(eq))
+    }
+
+    /**
+     * Включает/выключает игнорирование кнопок наушников.
+     * Значение читаётся [PlaybackService] напрямую из статического флага в [SettingsStore].
+     */
+    fun setIgnoreHeadsetButtons(ignore: Boolean) {
+        SettingsStore.ignoreHeadsetButtonsStatic = ignore
     }
 
     fun setTempoPitch(speed: Float, pitch: Float) {
